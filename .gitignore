@@ -1,0 +1,8 @@
+out/
+secrets/
+__pycache__/
+.playwright-cli/
+node_modules/
+tools/
+stats.csv
+views.json
