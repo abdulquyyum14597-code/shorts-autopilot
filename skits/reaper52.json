@@ -1,0 +1,81 @@
+{
+ "hook": "DEATH has LOST a soul: part 1",
+ "caption": "Have you seen this man? Part one of two.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "street",
+ "cast": {
+  "kevin": {
+   "color": "#3b2f5c",
+   "x": 800,
+   "voice": 0.62,
+   "extra": "reaper",
+   "look": -1,
+   "tts": "Algenib"
+  },
+  "bob": {
+   "color": "#ff9d3f",
+   "x": 330,
+   "voice": 1.05,
+   "look": 1,
+   "tts": "Puck"
+  }
+ },
+ "beats": [
+  "kevin shock: Bob. I have done a terrible thing. +sting",
+  "bob calm: Is it the milk again?",
+  "kevin: Worse. I lost a soul.",
+  "bob shock: A PERSON?",
+  "kevin calm: The inside of one. Mr Pickles. Eighty six.",
+  "bob: Where did you last have him?",
+  "kevin: In a sandwich bag.",
+  "bob angry: You put a man in a SANDWICH BAG?",
+  "kevin angry: It was a CLEAN one!",
+  "bob calm: And then?",
+  "kevin: I stopped for a coffee.",
+  "kevin shock: When I turned round, gone.",
+  {
+   "card": "MISSING SOUL",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob: Have you told your boss?",
+  "kevin shock: If my boss finds out, I get moved.",
+  "bob: Where?",
+  "kevin calm: Printers.",
+  "bob shock 0.8",
+  "bob: Okay. We find him. What does he like?",
+  "kevin: Bingo. Complaining. Ham.",
+  "bob happy: That's three places!",
+  "kevin calm: I checked bingo. They barred me.",
+  "bob: Why?",
+  "kevin smug: A lady shouted house and I took it wrong. +thud",
+  "bob angry: Focus! What does a loose soul do?",
+  "kevin calm: It looks for an empty body.",
+  "bob: Like what?",
+  "kevin: A sleeping man. A doll. A manager.",
+  "bob shock: A MANAGER?",
+  "kevin: Very roomy inside.",
+  {
+   "sfx": "buzz",
+   "wait": 0.7
+  },
+  "kevin shock: It's my boss.",
+  "kevin calm: Hello, sir. Yes. All fine. Got him right here.",
+  "bob smug: Wow.",
+  "kevin shock: He wants to SPEAK to him!",
+  "kevin angry: Bob! Be Mr Pickles!",
+  "bob shock: What?",
+  "kevin: Old! Cross! Ham!",
+  "bob angry: Who is this? Where's my HAM? +sting",
+  "kevin happy 0.8",
+  "kevin calm: He says it was lovely to meet you.",
+  "bob happy: I'm brilliant!",
+  "kevin shock: He says he's sending a car to collect you. +thud",
+  "bob shock: To collect WHO?",
+  {
+   "card": "PART 2 NEXT",
+   "wait": 1.5,
+   "sfx": "boom"
+  }
+ ]
+}

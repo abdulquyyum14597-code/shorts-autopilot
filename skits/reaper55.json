@@ -1,0 +1,72 @@
+{
+ "hook": "My bank says I am DEAD",
+ "caption": "He is standing right there. That is not proof.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "office",
+ "cast": {
+  "bob": {
+   "color": "#ff9d3f",
+   "x": 330,
+   "voice": 1.05,
+   "look": 1,
+   "tts": "Puck"
+  },
+  "pam": {
+   "color": "#59c3ff",
+   "x": 800,
+   "voice": 1.3,
+   "tts": "Kore",
+   "look": -1
+  }
+ },
+ "beats": [
+  "bob angry: My card stopped working!",
+  "pam calm: Let me look. Ah. You're dead. +sting",
+  "bob shock: I'm standing HERE!",
+  "pam: The computer says March.",
+  "bob: Do I LOOK dead?",
+  "pam smug: It's Monday. Everyone does.",
+  "bob angry: Just change it back!",
+  "pam: I can't. The dead can't make changes.",
+  "bob: I am NOT dead!",
+  "pam calm: That's what they all type.",
+  "bob: Here's my passport.",
+  "pam happy: Lovely. That belonged to him.",
+  "bob shock: To ME!",
+  "pam: Are you his next of kin?",
+  "bob angry: I'm his SAME of kin!",
+  {
+   "card": "PROOF OF LIFE",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "pam calm: There is a form. Proof of life.",
+  "bob happy: Great! Give it to me.",
+  "pam: It has to be signed by you.",
+  "bob smug: Done.",
+  "pam shock: Sir, that's signed by a dead man. +thud",
+  "pam: That's fraud.",
+  "bob calm 0.8",
+  "bob: Okay. What can the dead do here?",
+  "pam happy: Lots! Close accounts. Complain. Haunt.",
+  "bob: What happens to my money?",
+  "pam calm: It goes to whoever you left it to.",
+  "bob shock: I didn't leave a will.",
+  "pam smug: Then it goes to the bank.",
+  "bob angry: Of COURSE it does!",
+  "pam calm 0.7",
+  "bob smug: Fine. Then I don't have to pay my loan.",
+  "pam shock 0.8",
+  "bob happy: Dead men don't pay! +sting",
+  "pam: Wait.",
+  "bob happy: No rent! No tax! No gym!",
+  "pam angry: You can't just ENJOY it!",
+  "bob evil: Watch me. I'm a ghost. WOOO.",
+  "pam calm: One moment. Good news, sir.",
+  "pam happy: You're alive again! +click",
+  "bob shock: NO! Put it back!",
+  "pam smug: And you owe nine months of late fees.",
+  "bob angry: I was DEAD!",
+  "pam calm: That's not an excuse after the fact. +boom"
+ ]
+}

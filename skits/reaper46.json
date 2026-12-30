@@ -1,0 +1,76 @@
+{
+ "hook": "This pillow has a 100% SLEEP rate",
+ "caption": "Terms and conditions apply. Forever.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "home",
+ "cast": {
+  "kevin": {
+   "color": "#3b2f5c",
+   "x": 540,
+   "voice": 0.62,
+   "extra": "reaper",
+   "look": 0,
+   "tts": "Algenib"
+  }
+ },
+ "beats": [
+  "kevin happy: Are you still AWAKE at three in the morning? +sting",
+  "kevin: Counting sheep? Counting bills?",
+  "kevin smug: Counting the things you said at school?",
+  "kevin happy: Then you need the Forever Pillow!",
+  {
+   "card": "FOREVER PILLOW",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "kevin: Stuffed with genuine cloud. And some gravel.",
+  "kevin calm: Nobody has ever complained.",
+  "kevin smug: Nobody has ever woken up to complain.",
+  "kevin shock: That came out wrong.",
+  "kevin happy: Listen to our happy customers!",
+  "kevin: Gary from Leeds says... nothing.",
+  "kevin: Susan says... also nothing.",
+  "kevin smug: That is how COMFY they are.",
+  "kevin happy: But wait! There is more!",
+  {
+   "card": "BUY ONE, GET ONE",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "kevin: Order now and get a second pillow free.",
+  "kevin calm: For someone you don't like.",
+  "kevin smug 0.8",
+  "kevin happy: Washable! Fireproof! Bob proof!",
+  "kevin: We tested it on my friend Bob.",
+  "kevin shock: He slept for NINE days!",
+  "kevin calm: He lost his job. He looks amazing.",
+  "kevin angry: His skin! It's like a BABY! +sting",
+  "kevin happy: Only nineteen ninety nine!",
+  {
+   "card": "19.99 A MONTH",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "kevin calm: A month.",
+  "kevin: Every month.",
+  "kevin smug: Until you cancel.",
+  "kevin: To cancel, please stay awake and ring us.",
+  "kevin evil: You will not stay awake.",
+  "kevin shock: Was that my evil voice? Cut that. +click",
+  "kevin happy: The Forever Pillow! Sleep like you mean it!",
+  "kevin calm: Side effects include dreams about me.",
+  "kevin smug: I'm very good in them. I bring SNACKS.",
+  {
+   "sfx": "buzz",
+   "wait": 0.7
+  },
+  "kevin calm: Hello? Customer services.",
+  "kevin shock: Susan woke UP? +thud",
+  "kevin shock: What do you mean she wants a refund?",
+  "kevin calm: Madam. You had the best month of your life.",
+  "kevin angry: No, you cannot keep the pillow AND the money!",
+  "kevin smug: Fine. I'll come round in person.",
+  "kevin calm 0.9",
+  "kevin happy: She's changed her mind."
+ ]
+}

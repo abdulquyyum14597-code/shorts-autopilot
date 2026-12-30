@@ -1,0 +1,78 @@
+{
+ "hook": "I invented a DOG and it got worse",
+ "caption": "Confession time. His name is Biscuit.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "home",
+ "cast": {
+  "bob": {
+   "color": "#ff9d3f",
+   "x": 540,
+   "voice": 1.05,
+   "look": 0,
+   "tts": "Puck"
+  }
+ },
+ "beats": [
+  "bob calm: I need to tell someone this.",
+  "bob: Two years ago I didn't want to go to a party.",
+  "bob smug: So I said I had a dog.",
+  "bob: A sick dog.",
+  "bob happy: It worked perfectly! I stayed home in my pants.",
+  {
+   "card": "DAY 1",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob: Then they asked his name.",
+  "bob shock: I panicked. I said Biscuit.",
+  "bob calm: Week two, someone asked for a photo.",
+  "bob: I sent a picture of a dog from a bank advert.",
+  "bob shock: She said, oh, I KNOW that bank!",
+  "bob angry: Why does she know the bank?",
+  "bob calm: So Biscuit is now an actor.",
+  {
+   "card": "MONTH 6",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob: Biscuit has an agent.",
+  "bob smug: Biscuit did one film. In France.",
+  "bob: Biscuit is why I can't work Fridays.",
+  "bob happy: I got a PAY RISE to cover his vet bills! +sting",
+  "bob shock: And then the office made him a CAKE.",
+  "bob angry: They want him at the Christmas party!",
+  {
+   "card": "THE PARTY",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm: So I borrowed a dog.",
+  "bob: From a man outside a shop.",
+  "bob shock: The dog's name is Terminator. +thud",
+  "bob: He does not answer to Biscuit.",
+  "bob: He answers to violence.",
+  "bob calm: He ate the cake. Then the table.",
+  "bob shock: Then he bit my BOSS!",
+  "bob calm 0.8",
+  "bob: My boss asked for the insurance.",
+  "bob angry: For a dog I don't HAVE!",
+  "bob calm: So I had to say Biscuit died.",
+  "bob: Everyone cried. There was a silence.",
+  "bob shock: Someone started a charity run. In his NAME.",
+  "bob angry: I have to RUN it! Five kilometres!",
+  "bob calm: I have not run since school.",
+  {
+   "sfx": "knock",
+   "wait": 0.8
+  },
+  "bob shock: Hang on.",
+  "bob: There's a hooded man at the door.",
+  "bob shock: He says he's here for Biscuit.",
+  "bob calm: I said, mate. Take a number.",
+  {
+   "sfx": "knock",
+   "wait": 0.6
+  },
+  "bob shock: He says then he'll take MINE! +boom"
+ ]
+}

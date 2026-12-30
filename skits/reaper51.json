@@ -1,0 +1,114 @@
+{
+ "hook": "I waited ALL DAY for one parcel",
+ "caption": "He did not blink. It did not help.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "home",
+ "cast": {
+  "bob": {
+   "color": "#ff9d3f",
+   "x": 420,
+   "voice": 1.05,
+   "look": 0,
+   "tts": "Puck"
+  },
+  "van": {
+   "kind": "parcel",
+   "x": 760,
+   "show": false
+  }
+ },
+ "beats": [
+  {
+   "card": "8 AM",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob happy: Today the parcel comes. Between eight and eight.",
+  "bob happy: I'm not moving. +sting",
+  "bob calm 1.5",
+  {
+   "card": "11 AM",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm 1.2",
+  "bob: I won't make tea. They knock during tea.",
+  "bob shock 0.8",
+  {
+   "sfx": "buzz",
+   "wait": 0.8
+  },
+  "bob: \"Your driver is nine stops away.\"",
+  "bob happy: NINE!",
+  {
+   "card": "2 PM",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm: I need the toilet.",
+  "bob angry: That's what they WANT.",
+  "bob angry 1.5",
+  "bob: \"Your driver is eleven stops away.\"",
+  "bob shock: ELEVEN? He's going BACKWARDS! +thud",
+  {
+   "card": "5 PM",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob sleep 1.5",
+  "bob sleep: No. Stay awake. Think of the parcel.",
+  "bob: What did I even order?",
+  "bob calm 1.0",
+  "bob shock: I have no IDEA.",
+  {
+   "card": "7:59 PM",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob angry: One minute. I can see the van!",
+  "bob happy: He's stopping! He's getting out!",
+  "bob happy 1.0",
+  "bob shock: He's looking at the door.",
+  "bob: He's holding a card.",
+  "bob angry: I AM RIGHT HERE!",
+  {
+   "sfx": "whistle",
+   "wait": 0.8
+  },
+  "bob shock: \"Sorry we missed you.\" +sting",
+  "bob calm 1.5",
+  "bob angry: I was BEHIND the DOOR!",
+  "bob: I could hear him breathing!",
+  {
+   "sfx": "buzz",
+   "wait": 0.8
+  },
+  "bob: \"Your parcel has been delivered.\"",
+  "bob shock: Delivered WHERE?",
+  {
+   "sfx": "whistle",
+   "wait": 0.45
+  },
+  {
+   "who": "van",
+   "do": "drop",
+   "t": 0.5
+  },
+  {
+   "sfx": "thud",
+   "wait": 1.0
+  },
+  "bob shock 1.0",
+  "bob happy: It came through the ROOF!",
+  "bob happy: Best service I've ever had.",
+  "bob calm: Let's see what I waited for.",
+  {
+   "sfx": "click",
+   "wait": 1.2
+  },
+  "bob shock 1.0",
+  "bob calm: It's a \"sorry we missed you\" card.",
+  "bob angry: A BOX of them! I ordered these?",
+  "bob sleep: I was very tired when I ordered these. +boom"
+ ]
+}

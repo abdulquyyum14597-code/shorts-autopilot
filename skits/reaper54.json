@@ -1,0 +1,78 @@
+{
+ "hook": "My gym will NOT let me leave",
+ "caption": "To cancel, please run to the desk.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "office",
+ "cast": {
+  "bob": {
+   "color": "#ff9d3f",
+   "x": 330,
+   "voice": 1.05,
+   "look": 1,
+   "tts": "Puck"
+  },
+  "tina": {
+   "color": "#3f8f6b",
+   "x": 800,
+   "voice": 1.25,
+   "tts": "Laomedeia",
+   "look": -1
+  }
+ },
+ "beats": [
+  "bob calm: Hi. I'd like to cancel.",
+  "tina happy: Cancel what, champion? +sting",
+  "bob: My membership.",
+  "tina shock: But you only just STARTED!",
+  "bob: I've been paying for three years.",
+  "tina happy: And how many visits?",
+  "bob calm: This one.",
+  "tina: So you're fresh! That's amazing.",
+  "bob angry: Cancel it.",
+  "tina calm: Sure. You need to bring a letter.",
+  "bob smug: I have a letter.",
+  "tina: Signed by a doctor.",
+  "bob: Signed.",
+  "tina: A second doctor who disagrees.",
+  "bob shock: What? +thud",
+  "tina: And your primary school teacher.",
+  "bob angry: She's ninety!",
+  "tina happy: Then hurry!",
+  {
+   "card": "STEP 4 OF 30",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm: Can I just stop paying?",
+  "tina smug: Of course. Then we send Darren.",
+  "bob: Who is Darren?",
+  "tina calm: You don't want to meet Darren.",
+  "bob shock 0.8",
+  "bob: What if I move house?",
+  "tina: We have a gym near your new house.",
+  "bob: What if I move abroad?",
+  "tina happy: We open one.",
+  "bob angry: What if I DIE?",
+  "tina smug: We have a monthly rate for that. +sting",
+  "bob shock 0.8",
+  "bob calm: Fine. What does it take?",
+  "tina: One thing. Beat me at one press up.",
+  "bob happy: One? Easy!",
+  {
+   "sfx": "thud",
+   "wait": 1.2
+  },
+  "bob angry 1.0",
+  "bob shock: I can't get back UP!",
+  "tina happy: Excellent form! Lovely rest!",
+  "bob: Help me.",
+  "tina calm: That's personal training. Forty an hour.",
+  "bob angry: I'm not paying!",
+  "tina: Then enjoy the floor.",
+  "bob calm 1.0",
+  "bob: How long have people stayed down here?",
+  "tina smug: Ask Darren.",
+  "bob shock: Where's Darren?",
+  "tina calm: Next to you. Since April. +boom"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "hook": "DEATH does a talk show",
+ "caption": "He was booked instead of a chef.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "office",
+ "cast": {
+  "host": {
+   "color": "#c74b8a",
+   "x": 330,
+   "voice": 1.3,
+   "tts": "Laomedeia",
+   "look": 1
+  },
+  "kevin": {
+   "color": "#3b2f5c",
+   "x": 800,
+   "voice": 0.62,
+   "extra": "reaper",
+   "look": -1,
+   "tts": "Algenib"
+  }
+ },
+ "beats": [
+  "host happy: Welcome back to Morning Sunshine! +sting",
+  "host happy: Today we have a very special guest!",
+  "host: He makes pasta! Say hello to Kevin!",
+  "kevin calm: Hello. I don't make pasta.",
+  "host shock 0.6",
+  "host happy: So modest! What's in the pot today, Kevin?",
+  "kevin: There is no pot. I end lives.",
+  "host shock: Ha! And on a budget?",
+  "kevin calm: Mostly on foot.",
+  "host: Any tips for our viewers at home?",
+  "kevin happy: Yes! Look both ways.",
+  "kevin smug: And stop eating things off the floor. Brenda.",
+  "host shock: How do you know my NAME for it?",
+  "kevin calm: I have a file on the floor.",
+  {
+   "card": "LIVE: CHEF KEVIN",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "host happy: Let's take a caller!",
+  {
+   "sfx": "buzz",
+   "wait": 0.6
+  },
+  "host: Line one, you're on Morning Sunshine!",
+  "host calm: She asks, can you freeze it?",
+  "kevin calm: I have frozen several people.",
+  "host shock: Lovely. And it keeps?",
+  "kevin: Indefinitely. +thud",
+  "host shock 0.8",
+  "host angry: You are NOT a chef!",
+  "kevin calm: I told you. Twice.",
+  "host angry: We had the real one! Where is he?",
+  "kevin: Big man? White hat? Loved butter?",
+  "host calm: Yes.",
+  "kevin calm: Ah.",
+  "kevin smug: That is why I was early.",
+  "host shock: You TOOK our chef? +boom",
+  "kevin: He went very happy. Mouth full.",
+  "host angry: I have ten minutes of show left!",
+  "kevin calm: So you want me to cook?",
+  "host angry: COOK!",
+  "kevin happy: Fine! First, take one egg.",
+  "kevin calm: Now think about where the egg is going.",
+  "kevin: It had hopes. It had a mother.",
+  "host shock: Are you making the egg SAD?",
+  "kevin angry: The egg should KNOW!",
+  "host calm 0.7",
+  "host happy: The phones are going mad. They love you!",
+  "kevin shock: They do? Nobody loves me.",
+  "host smug: Same time next week?",
+  "kevin happy: Can I bring my OWN floor food? +sting"
+ ]
+}

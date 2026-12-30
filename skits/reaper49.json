@@ -1,0 +1,80 @@
+{
+ "hook": "4 signs your LANDLORD is a vampire",
+ "caption": "Number two explains the deposit.",
+ "tags": "#animation #comedy #3danimation",
+ "scene": "home",
+ "cast": {
+  "bob": {
+   "color": "#ff9d3f",
+   "x": 540,
+   "voice": 1.05,
+   "look": 0,
+   "tts": "Puck"
+  }
+ },
+ "beats": [
+  "bob calm: I have lived here three years.",
+  "bob: And I have noticed some things.",
+  "bob shock: My landlord might not be alive! +sting",
+  {
+   "card": "1. NIGHT INSPECTIONS",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob: He only visits after sunset.",
+  "bob angry: Three in the morning. With a clipboard.",
+  "bob calm: He says it's to check the damp.",
+  "bob: He didn't look at the damp once.",
+  "bob shock: He looked at my NECK.",
+  {
+   "card": "2. THE DEPOSIT",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm: He took my deposit in eighteen ninety.",
+  "bob shock: I mean he STILL talks about eighteen ninety.",
+  "bob: He says money was better then.",
+  "bob angry: He will not give it back.",
+  "bob: He says wait until he dies.",
+  "bob shock: He winked! +thud",
+  {
+   "card": "3. NO MIRRORS",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm: I asked for a bathroom mirror.",
+  "bob: He said mirrors are a luxury item.",
+  "bob smug: I put one up anyway.",
+  "bob shock: He brushed his teeth in it. Nothing!",
+  "bob: Just a toothbrush. Floating. Very angry.",
+  {
+   "card": "4. YOU MUST INVITE HIM",
+   "wait": 0.8,
+   "sfx": "boom"
+  },
+  "bob calm: He cannot come in unless I invite him.",
+  "bob smug: Which I found out by accident.",
+  "bob happy: Now when the rent is due, I just don't!",
+  "bob happy: He stands there! All NIGHT!",
+  "bob evil: I wave. I eat crisps at him.",
+  "bob: He's been out there since Tuesday.",
+  {
+   "sfx": "knock",
+   "wait": 0.8
+  },
+  "bob angry: WHAT?",
+  "bob calm: He says the boiler is broken.",
+  "bob shock: It IS broken. I have no hot water.",
+  "bob angry: So fix it!",
+  "bob calm: He says invite me in and I will.",
+  "bob: Clever.",
+  "bob calm 0.9",
+  "bob shock: It's very cold in here.",
+  "bob calm: Okay. Fine. Come in.",
+  "bob: But only to the boiler.",
+  "bob shock: Why are you in the KITCHEN? +boom",
+  "bob angry: That is not the boiler! That is my SANDWICH!",
+  "bob calm: Oh. He just wanted food.",
+  "bob smug: Now I feel bad. He still owes me a deposit."
+ ]
+}
