@@ -26,7 +26,7 @@ async function youtube(p, v) {
   await d.getByText(/youtube\.com\/shorts\/|youtu\.be\//).first().waitFor({timeout: 90000}); // the link shows late
   const link = (await words(d)).match(/https:\/\/(youtube\.com\/shorts|youtu\.be)\/[\w-]+/)[0];
   for (let i = 0; i < 3; i++) { await d.locator('#next-button').click(); await p.waitForTimeout(1200); }
-  await d.getByText(/Checks complete/).first().waitFor({timeout: 240000});
+  await d.getByText(/Checks complete/).first().waitFor({timeout: 420000});
   if (!/No issues found/.test(await words(d))) throw new Error('YouTube found an issue, look at the draft ' + link);
   await d.locator('tp-yt-paper-radio-button[name=PUBLIC]').click();
   await d.locator('#done-button').click();
@@ -69,7 +69,7 @@ async function instagram(p, v) {
   await box.waitFor({timeout: 30000});
   await type(p, box, `${v.title.replace(' #shorts', '')} ${v.caption}`);
   await p.locator('[role=dialog]').getByRole('button', {name: 'Share', exact: true}).click();
-  await p.getByText(/has been shared/).first().waitFor({timeout: 240000});
+  await p.getByText(/has been shared/).first().waitFor({timeout: 420000});
   return 'posted';
 }
 
