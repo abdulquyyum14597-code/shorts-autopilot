@@ -39,6 +39,7 @@ skits/*.json  ->  make.py  ->  listen.py  ->  post.py approve  ->  post.py daily
 - A video is marked before its upload starts. After a crash it is skipped, so it is never posted twice.
 - If the internet is down, or YouTube says the daily upload limit is reached, the video stays in line.
 - After two failed uploads on a site in one day, it stops using that site until the next day.
+- YouTube gets at most one video an hour. While it is behind the other sites, it posts outside the set hours too until it catches up.
 
 ## Setup
 

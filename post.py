@@ -89,6 +89,14 @@ def ready(platform, most, out=OUT):
     return [(p, s) for p, s in specs if s["approved"] and platform not in s["posted"] and p.with_suffix(".mp4").exists()][:max(most - today, 0)]
 
 
+def behind(platforms, out=OUT):
+    """Whether an approved video is up everywhere else but not on YouTube."""
+    others = set(platforms) - {"youtube"}
+    specs = [(p, load(p)) for p in out.glob("*.json")]
+    return bool(others) and any(s["approved"] and "youtube" not in s["posted"] and others <= set(s["posted"])
+                                and p.with_suffix(".mp4").exists() for p, s in specs)
+
+
 def run(platform, most, upload, out=OUT, each=None):
     for path, spec in ready(platform, most, out)[:each]:
         # Recorded before uploading: after a crash the video is skipped, never posted twice.
@@ -168,7 +176,10 @@ def daily(now=False):
     """
     plan = settings()
     most = plan["days"].get(time.strftime("%Y-%m-%d"), plan["most"]) if now else due(time.localtime(), plan)
-    if not any(ready(x, most) for x in plan["platforms"]):
+    mosts = dict.fromkeys(plan["platforms"], most)
+    if "youtube" in mosts and behind(plan["platforms"]):
+        mosts["youtube"] = 10**6  # catch up at any hour, one a run, until YouTube's own limit refuses
+    if not any(ready(x, mosts[x]) for x in plan["platforms"]):
         return
     try:
         socket.create_connection(("www.youtube.com", 443), 15).close()
@@ -183,7 +194,7 @@ def daily(now=False):
     try:
         for x in plan["platforms"]:
             try:  # one site changing its page must not stop the others
-                run(x, most, website(x), each=2)  # two at most, so a missed day does not come out at once
+                run(x, mosts[x], website(x), each=1 if x == "youtube" else 2)  # so a missed day does not come out at once
             except (SystemExit, Exception) as e:
                 print(f"{x} FAILED: {e}", flush=True)
         track()
@@ -257,6 +268,10 @@ def test():
         for n in ("n9", "n10"):
             mark(d / f"{n}.json", posted={"z": {"day": time.strftime("%Y-%m-%d"), "id": "started, check"}})
         assert ready("z", 9, d) == []
+        assert not behind(("youtube", "q"), d)
+        (d / "n11.json").write_text(json.dumps({"approved": True, "posted": {"q": {}}}))
+        (d / "n11.mp4").touch()
+        assert behind(("youtube", "q"), d)
     text = """- Videos per day: 10
 - 2026-12-27: 7
 - First post at: 12:00
