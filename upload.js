@@ -3,7 +3,7 @@
 const words = async l => (await l.innerText()).replace(/\s+/g, ' ');
 const clickIfThere = async (l, ms = 2500) => { try { await l.click({timeout: ms}); } catch { /* not shown this time */ } };
 const type = async (p, box, text) => {
-  await box.click();
+  await box.click({timeout: 5000}).catch(() => box.focus()); // the hashtag list can cover the box
   await p.keyboard.press('Control+A');
   await p.keyboard.insertText(text);
   const got = (await box.innerText()).replace(/\s+/g, ' ').trim();
