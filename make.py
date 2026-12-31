@@ -381,6 +381,8 @@ if __name__ == "__main__":
     elif len(sys.argv) == 2 and sys.argv[1].endswith(".json"):
         save(Path(sys.argv[1]))
     elif len(sys.argv) == 1:
+        if (ROOT / "PAUSED").exists():
+            raise SystemExit("paused: delete the PAUSED file to render again")
         lock = socket.socket()
         try:
             lock.bind(("127.0.0.1", 47613))  # held while this runs: two renders at once would mix up their pictures
