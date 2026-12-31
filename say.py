@@ -166,7 +166,7 @@ def cast_lines(cast, said):
             return parts
     for name in names:
         mine = [i for i, line in enumerate(said) if line[0] == name]
-        parts = fetch(MODELS, {name: voices[name]}, [said[i] for i in mine])
+        parts = fetch(ACTING, {name: voices[name]}, [said[i] for i in mine])
         if not parts:
             raise SystemExit("no voice yet: the free limit is used up or the internet is down")
         for i, sound in zip(mine, parts):
