@@ -174,6 +174,8 @@ def daily(now=False):
 
     now: ignore the posting hours, up to the day's number (for when the user asks to post at once).
     """
+    if (ROOT / "PAUSED").exists():  # delete the file to start posting again
+        return
     plan = settings()
     most = plan["days"].get(time.strftime("%Y-%m-%d"), plan["most"]) if now else due(time.localtime(), plan)
     mosts = dict.fromkeys(plan["platforms"], most)
